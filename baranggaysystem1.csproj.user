@@ -1,0 +1,113 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Controllers\AdminDashboard.Controller.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Controllers\AnnouncementForm.Controller.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Controllers\BlotterForm.Controller.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Controllers\Certification.Controller.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Controllers\EllieAssistant.Controller.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Controllers\Form1.Controller.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Controllers\ProjectForm.Controller.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Controllers\RegisterForm.Controller.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Controllers\ResidentForm.Controller.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Controllers\ResidentModuleControl.Controller.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Controllers\SidebarSettingsForm.Controller.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Controllers\UpdateUserForm.Controller.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Controllers\UsersListForm.Controller.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Controls\ActionCalendarControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Controls\LoadingOverlay.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Forms\AdminDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\AdminDashboard.Ribbon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\AnnouncementForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\AttachmentModuleForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\BlotterForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Certification.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\EllieAssistantForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\GlobalSearchForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\ProjectForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\RegisterForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Reports.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\ResidentForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\ResidentModuleControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\ResidentModuleControl.Logic.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\ResidentModuleControl.Navigation.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\Residents.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\SidebarSettingsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\StaffDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\UpdateUserForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\UsersListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
